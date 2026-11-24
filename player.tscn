@@ -1,16 +1,15 @@
-[gd_scene load_steps=6 format=3 uid="uid://djbcb0mxewosg"]
+[gd_scene format=3 uid="uid://djbcb0mxewosg"]
 
 [ext_resource type="Script" uid="uid://ckukswuy7g5ht" path="res://player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://buls1661pn0gc" path="res://Sprites/monataria.webp" id="2_hqtel"]
-[ext_resource type="Texture2D" uid="uid://bcnbn02kkq2bp" path="res://Sprites/player3.png" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://dy7cup7wg0spw" path="res://Sprites/cowboybaby arm.png" id="2_onrkg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_hqtel"]
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_i3pqv")
+"texture": ExtResource("2_onrkg")
 }],
-"loop": true,
+"loop": 1,
 "name": &"Cavalgando",
 "speed": 5.0
 }]
@@ -19,25 +18,20 @@ animations = [{
 radius = 17.0
 height = 36.0
 
-[node name="Player" type="CharacterBody2D"]
+[node name="Player" type="CharacterBody2D" unique_id=882158193 groups=["player"]]
 script = ExtResource("1_onrkg")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=985820742]
 top_level = true
 position = Vector2(578, 260)
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(140, 596)
-scale = Vector2(0.288888, 0.288888)
-texture = ExtResource("2_hqtel")
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(138.987, 567.072)
-scale = Vector2(0.060017, 0.044041)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=603638106]
+position = Vector2(198, 543.00006)
+scale = Vector2(0.13943045, 0.10231528)
 sprite_frames = SubResource("SpriteFrames_hqtel")
 animation = &"Cavalgando"
 frame_progress = 0.247989
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(138, 567)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2011329237]
+position = Vector2(155, 550)
 shape = SubResource("CapsuleShape2D_sweqy")

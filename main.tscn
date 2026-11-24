@@ -17,22 +17,27 @@ offset_left = 24.0
 offset_top = 20.0
 theme_override_font_sizes/font_size = 28
 
+[node name="LivesLabel" type="Label" parent="HUD" unique_id=1397581776]
+offset_left = 270.0
+offset_top = 20.0
+theme_override_font_sizes/font_size = 28
+
 [node name="SpeechBubble" parent="HUD" unique_id=1973771862 instance=ExtResource("5_bubble")]
-offset_left = 96.00001
-offset_top = 212.0
-offset_right = 832.0
-offset_bottom = 325.0
+offset_left = -55.999992
+offset_top = 218.00002
+offset_right = 680.0
+offset_bottom = 331.0
 scale = Vector2(0.39999998, 0.39999998)
 
 [node name="Background" parent="." unique_id=1203585207 instance=ExtResource("2_h2yge")]
 position = Vector2(-4, -36)
 
 [node name="Player" parent="." unique_id=1507158020 instance=ExtResource("1_0xm2m")]
-position = Vector2(0, -97)
+position = Vector2(-1, -57)
 
 [node name="arma" parent="Player" unique_id=1322569584 instance=ExtResource("3_1bvp3")]
-position = Vector2(157, 570)
-scale = Vector2(0.03, 0.03)
+position = Vector2(173, 527)
+scale = Vector2(0.02, 0.02)
 
 [node name="Spawner" type="Node2D" parent="." unique_id=75708282]
 script = ExtResource("3_h2yge")
@@ -45,4 +50,5 @@ position = Vector2(1235, 100)
 
 [node name="SpawnTimer" type="Timer" parent="Spawner" unique_id=1346886624]
 
-[node name="FlyingSpawnTimer" type="Timer" parent="Spawner" unique_id=1399417431]
+[node name="HouseSpawnTimer" type="Timer" parent="Spawner" unique_id=559253759]
+one_shot = true

@@ -14,9 +14,9 @@ func _process(delta: float) -> void:
 	global_position = camera.global_position
 	region_rect.size = visible_size + Vector2(padding * 2.0, padding * 2.0)
 	region_rect.position.x += speed * delta
-func _ready() -> void:
-	mudancaFundo()
-	
+#func _ready() -> void:
+	#mudancaFundo()
+		
 func mudancaFundo() -> void:
 	while true:
 		await get_tree().create_timer(5.0).timeout

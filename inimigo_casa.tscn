@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://dwyhj45u387d4"]
+
+[ext_resource type="Script" uid="uid://b4ooevcdt4vm1" path="res://inimigo_casa.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dswsdfiu30c71" path="res://Sprites/Inimigo1.webp" id="2_texture"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_window_enemy"]
+radius = 13.0
+height = 40.0
+
+[node name="InimigoCasa" type="Node2D" unique_id=863571673]
+script = ExtResource("1_script")
+
+[node name="WallFront" type="Polygon2D" parent="." unique_id=1581688862]
+position = Vector2(80.00001, -180)
+scale = Vector2(0.899, 0.401)
+color = Color(0.42, 0.22, 0.12, 1)
+polygon = PackedVector2Array(-120, -160, -56, -160, -56, 0, -120, 0, -119.999985, -82.619125)
+
+[node name="WindowEnemy" type="CharacterBody2D" parent="." unique_id=1470469570 groups=["enemies", "indestructible_enemies"]]
+position = Vector2(0, -216)
+
+[node name="Sprite2D" type="Sprite2D" parent="WindowEnemy" unique_id=653573330]
+position = Vector2(0, 5.999998)
+scale = Vector2(0.13888888, 0.1388889)
+texture = ExtResource("2_texture")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WindowEnemy" unique_id=1657909552]
+shape = SubResource("CapsuleShape2D_window_enemy")
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=164908122]
+position = Vector2(0, -215)
+
+[node name="FireTimer" type="Timer" parent="." unique_id=1884441604]
+one_shot = true
+
+[node name="WindowNotifier" type="VisibleOnScreenNotifier2D" parent="." unique_id=643703948]
+position = Vector2(0, -216)
+rect = Rect2(-34, -32, 68, 64)
+
+[node name="House" type="Node2D" parent="." unique_id=154638824]
+position = Vector2(0, -140.00002)
+scale = Vector2(0.72, 0.72)
+
+[node name="WallFront" type="Polygon2D" parent="House" unique_id=53894871]
+position = Vector2(44.444458, -38.888893)
+scale = Vector2(0.883, 0.688)
+color = Color(0.42, 0.22, 0.12, 1)
+polygon = PackedVector2Array(-120, -160, -56, -160, -56, 0, -120, 0, -119.999985, -82.619125)
+
+[node name="WallFront2" type="Polygon2D" parent="House" unique_id=159985679]
+position = Vector2(111.11111, -38.88887)
+scale = Vector2(0.883, 0.688)
+color = Color(0.42, 0.22, 0.12, 1)
+polygon = PackedVector2Array(-120, -160, -56, -160, -56, 0, -120, 0, -119.999985, -82.619125)
+
+[node name="WallLeft" type="Polygon2D" parent="House" unique_id=51606028]
+color = Color(0.42, 0.22, 0.12, 1)
+polygon = PackedVector2Array(-120, -160, -56, -160, -56, 0, -120, 0)
+
+[node name="WallRight" type="Polygon2D" parent="House" unique_id=805330789]
+color = Color(0.42, 0.22, 0.12, 1)
+polygon = PackedVector2Array(56, -160, 120, -160, 120, 0, 56, 0)
+
+[node name="WallAboveWindow" type="Polygon2D" parent="House" unique_id=545855431]
+color = Color(0.48, 0.27, 0.14, 1)
+polygon = PackedVector2Array(-56, -160, 56, -160, 56, -140, -56, -140)
+
+[node name="WallBelowWindow" type="Polygon2D" parent="House" unique_id=1330997999]
+color = Color(0.48, 0.27, 0.14, 1)
+polygon = PackedVector2Array(-56, -58, 56, -58, 56, 0, -56, 0)
+
+[node name="WindowLeft" type="Polygon2D" parent="House" unique_id=2034522371]
+color = Color(0.16, 0.09, 0.06, 1)
+polygon = PackedVector2Array(-60, -148, -52, -148, -52, -50, -60, -50)
+
+[node name="WindowRight" type="Polygon2D" parent="House" unique_id=2024785010]
+color = Color(0.16, 0.09, 0.06, 1)
+polygon = PackedVector2Array(52, -148, 60, -148, 60, -50, 52, -50)
+
+[node name="WindowTop" type="Polygon2D" parent="House" unique_id=967682373]
+color = Color(0.16, 0.09, 0.06, 1)
+polygon = PackedVector2Array(-60, -148, 60, -148, 60, -140, -60, -140)
+
+[node name="WindowSill" type="Polygon2D" parent="House" unique_id=1696889350]
+color = Color(0.24, 0.12, 0.07, 1)
+polygon = PackedVector2Array(-64, -58, 64, -58, 64, -48, -64, -48)
+
+[node name="Roof" type="Polygon2D" parent="House" unique_id=1118994367]
+color = Color(0.2, 0.1, 0.08, 1)
+polygon = PackedVector2Array(-140, -160, -112, -205, 112, -205, 140, -160)
+
+[node name="RoofHighlight" type="Polygon2D" parent="House" unique_id=931664262]
+color = Color(0.38, 0.19, 0.12, 1)
+polygon = PackedVector2Array(-126, -169, -106, -196, 106, -196, 126, -169)

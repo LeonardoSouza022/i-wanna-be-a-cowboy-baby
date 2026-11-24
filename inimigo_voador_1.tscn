@@ -1,18 +1,20 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene format=3 uid="uid://cal0ilu4fswsg"]
 
-[ext_resource type="Script" path="res://inimigo_voador.gd" id="1_flying"]
-[ext_resource type="Texture2D" path="res://Sprites/Inimigo1.webp" id="2_enemy"]
+[ext_resource type="Script" uid="uid://b3rnivvaj4qyl" path="res://inimigo_voador.gd" id="1_flying"]
+[ext_resource type="Texture2D" uid="uid://c10amrql47t5l" path="res://Sprites/cegonha_suavizada.png" id="2_8id0b"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_flying"]
 radius = 19.0
-height = 62.0
+height = 82.0
 
-[node name="InimigoVoador1" type="CharacterBody2D" groups=["enemies", "flying_enemies"]]
+[node name="InimigoVoador1" type="CharacterBody2D" unique_id=2037067395 groups=["enemies", "flying_enemies"]]
 script = ExtResource("1_flying")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
-scale = Vector2(0.3125, 0.3125)
-texture = ExtResource("2_enemy")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=194595272]
+position = Vector2(16.55549, -1.4257833)
+scale = Vector2(0.093756065, 0.09375606)
+texture = ExtResource("2_8id0b")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=266185582]
+rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_flying")
