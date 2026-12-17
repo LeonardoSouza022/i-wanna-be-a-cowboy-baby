@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://3rutlsmf2hyu"
+path="res://.godot/imported/Confronting The Man In Black.mp3-427a57a15098399680a1571133c44731.mp3str"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/MP3/Confronting The Man In Black.mp3"
+dest_files=["res://.godot/imported/Confronting The Man In Black.mp3-427a57a15098399680a1571133c44731.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

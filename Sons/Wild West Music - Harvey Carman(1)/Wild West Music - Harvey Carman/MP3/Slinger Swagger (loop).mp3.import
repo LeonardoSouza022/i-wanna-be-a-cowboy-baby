@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://c4a3w1v470c1u"
+path="res://.godot/imported/Slinger Swagger (loop).mp3-9c80c1cc527a78f2f2f4bf78c8d86f74.mp3str"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/MP3/Slinger Swagger (loop).mp3"
+dest_files=["res://.godot/imported/Slinger Swagger (loop).mp3-9c80c1cc527a78f2f2f4bf78c8d86f74.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

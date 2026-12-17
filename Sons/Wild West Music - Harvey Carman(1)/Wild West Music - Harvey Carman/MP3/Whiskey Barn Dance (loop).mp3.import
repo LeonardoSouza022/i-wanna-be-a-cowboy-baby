@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://ckuav25xstusc"
+path="res://.godot/imported/Whiskey Barn Dance (loop).mp3-ccb1940c441f76b6bcb9c65ecce93711.mp3str"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/MP3/Whiskey Barn Dance (loop).mp3"
+dest_files=["res://.godot/imported/Whiskey Barn Dance (loop).mp3-ccb1940c441f76b6bcb9c65ecce93711.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

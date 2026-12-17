@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://b6p7rcut5dctf"
+path="res://.godot/imported/We Ride At Dawn! (loop).mp3-cea84b918b5e422a89e95509e6eefa7d.mp3str"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/MP3/We Ride At Dawn! (loop).mp3"
+dest_files=["res://.godot/imported/We Ride At Dawn! (loop).mp3-cea84b918b5e422a89e95509e6eefa7d.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
