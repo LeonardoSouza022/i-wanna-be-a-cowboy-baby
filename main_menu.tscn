@@ -1,0 +1,139 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://main_menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" path="res://Sprites/Novas_sprites/menu.png" id="2_menu_background"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_menu"]
+
+[node name="MainMenu" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_menu")
+
+[node name="Background" type="TextureRect" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_menu_background")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="MenuButtons" type="Control" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlayButton" type="Button" parent="MenuButtons"]
+anchor_left = 0.37
+anchor_top = 0.4
+anchor_right = 0.59
+anchor_bottom = 0.61
+focus_mode = 2
+flat = true
+theme_override_styles/normal = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_menu")
+
+[node name="ControlsButton" type="Button" parent="MenuButtons"]
+anchor_left = 0.075
+anchor_top = 0.55
+anchor_right = 0.21
+anchor_bottom = 0.72
+focus_mode = 2
+flat = true
+theme_override_styles/normal = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_menu")
+
+[node name="CreditsButton" type="Button" parent="MenuButtons"]
+anchor_left = 0.37
+anchor_top = 0.7
+anchor_right = 0.56
+anchor_bottom = 0.86
+focus_mode = 2
+flat = true
+theme_override_styles/normal = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_menu")
+
+[node name="QuitButton" type="Button" parent="MenuButtons"]
+anchor_left = 0.81
+anchor_top = 0.53
+anchor_right = 0.94
+anchor_bottom = 0.71
+focus_mode = 2
+flat = true
+theme_override_styles/normal = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_menu")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_menu")
+
+[node name="CreditsPanel" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -270.0
+offset_top = -225.0
+offset_right = 270.0
+offset_bottom = 225.0
+
+[node name="Content" type="VBoxContainer" parent="CreditsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="Title" type="Label" parent="CreditsPanel/Content"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.72, 0.32, 1)
+theme_override_font_sizes/font_size = 38
+horizontal_alignment = 1
+text = "CRÉDITOS"
+
+[node name="MusicHeading" type="Label" parent="CreditsPanel/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+text = "TRILHA SONORA"
+
+[node name="MusicCredit" type="Label" parent="CreditsPanel/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+horizontal_alignment = 1
+text = "Wild West Music - Harvey Carman\nLicença CC BY 4.0\nhttps://creativecommons.org/licenses/by/4.0/"
+
+[node name="SoundHeading" type="Label" parent="CreditsPanel/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+text = "EFEITOS SONOROS"
+
+[node name="SoundCredit" type="Label" parent="CreditsPanel/Content"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+horizontal_alignment = 1
+text = "Efeitos sonoros: SFXMint\nhttps://sfxmint.com"
+
+[node name="BackButton" type="Button" parent="CreditsPanel/Content"]
+custom_minimum_size = Vector2(320, 48)
+layout_mode = 2
+text = "VOLTAR"
+
+[connection signal="pressed" from="MenuButtons/PlayButton" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="MenuButtons/ControlsButton" to="." method="_on_controls_pressed"]
+[connection signal="pressed" from="MenuButtons/QuitButton" to="." method="_on_quit_pressed"]
+[connection signal="pressed" from="MenuButtons/CreditsButton" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="CreditsPanel/Content/BackButton" to="." method="_on_credits_back_pressed"]

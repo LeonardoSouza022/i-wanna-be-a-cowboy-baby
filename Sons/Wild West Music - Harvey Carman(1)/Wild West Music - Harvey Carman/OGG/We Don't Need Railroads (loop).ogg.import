@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://co8g4pqt05jy3"
+path="res://.godot/imported/We Don't Need Railroads (loop).ogg-64ff031583f73604cc63370ee3f2e738.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/OGG/We Don't Need Railroads (loop).ogg"
+dest_files=["res://.godot/imported/We Don't Need Railroads (loop).ogg-64ff031583f73604cc63370ee3f2e738.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

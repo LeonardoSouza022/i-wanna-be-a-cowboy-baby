@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dafb0f662wgtr"
+path="res://.godot/imported/Slinger Swagger (loop).ogg-502748053b7661d7a98e9003843e87f3.oggvorbisstr"
+
+[deps]
+
+source_file="res://Sons/Wild West Music - Harvey Carman(1)/Wild West Music - Harvey Carman/OGG/Slinger Swagger (loop).ogg"
+dest_files=["res://.godot/imported/Slinger Swagger (loop).ogg-502748053b7661d7a98e9003843e87f3.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

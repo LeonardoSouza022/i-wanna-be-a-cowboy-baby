@@ -79,7 +79,7 @@ func _fire_at_player() -> void:
 	if bullet == null:
 		push_error("A cena da bala da casa precisa ter um nó raiz Area2D.")
 		return
-	get_tree().root.add_child(bullet)
+	get_tree().current_scene.add_child(bullet)
 	bullet.global_position = muzzle.global_position
 	bullet.global_rotation = (target_position - muzzle.global_position).angle()
 	bullet.set("is_enemy_bullet", true)

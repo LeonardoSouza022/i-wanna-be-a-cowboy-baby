@@ -1,17 +1,18 @@
 [gd_scene format=3 uid="uid://dwj2qhh7t8wh8"]
 
 [ext_resource type="Script" uid="uid://c62sxwie4xljs" path="res://character_body_2d.gd" id="1_miy63"]
-[ext_resource type="Texture2D" uid="uid://dswsdfiu30c71" path="res://Sprites/Inimigo1.webp" id="2_fwwet"]
+[ext_resource type="Texture2D" path="res://Sprites/Novas_sprites/inimigo_chao.png" id="2_fwwet"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_8nd5y"]
 radius = 19.0
 height = 62.0
 
 [node name="Inimigo1" type="CharacterBody2D" unique_id=1669285759 groups=["enemies"]]
+scale = Vector2(1.1, 1.1)
 script = ExtResource("1_miy63")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1757166854]
-scale = Vector2(0.3125, 0.3125)
+scale = Vector2(0.105, 0.105)
 texture = ExtResource("2_fwwet")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2078209168]

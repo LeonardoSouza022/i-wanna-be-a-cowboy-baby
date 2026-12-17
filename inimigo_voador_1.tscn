@@ -4,17 +4,30 @@
 [ext_resource type="Texture2D" uid="uid://c10amrql47t5l" path="res://Sprites/cegonha_suavizada.png" id="2_8id0b"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_flying"]
-radius = 19.0
-height = 82.0
+radius = 22.0
+height = 90.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_hitbox"]
+radius = 25.0
+height = 100.0
 
 [node name="InimigoVoador1" type="CharacterBody2D" unique_id=2037067395 groups=["enemies", "flying_enemies"]]
 script = ExtResource("1_flying")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=194595272]
 position = Vector2(16.55549, -1.4257833)
-scale = Vector2(0.093756065, 0.09375606)
+scale = Vector2(0.08, 0.08)
 texture = ExtResource("2_8id0b")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=266185582]
+position = Vector2(4, -1)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_flying")
+
+[node name="Hitbox" type="Area2D" parent="."]
+collision_layer = 0
+collision_mask = 1
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox"]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_hitbox")

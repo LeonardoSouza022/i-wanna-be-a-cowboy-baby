@@ -21,7 +21,7 @@ position = Vector2(0, -216)
 
 [node name="Sprite2D" type="Sprite2D" parent="WindowEnemy" unique_id=653573330]
 position = Vector2(0, 5.999998)
-scale = Vector2(0.13888888, 0.1388889)
+scale = Vector2(0.08, 0.08)
 texture = ExtResource("2_texture")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="WindowEnemy" unique_id=1657909552]
